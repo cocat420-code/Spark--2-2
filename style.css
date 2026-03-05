@@ -1,0 +1,179 @@
+/* GLOBAL STYLING */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #4e73df, #1cc88a);
+}
+
+/* HEADER */
+.main-header {
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+.event-title {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.event-description {
+    line-height: 1.6;
+}
+
+/* EVENT INFO TABLE */
+.event-info {
+    width: 80%;
+    margin: 20px auto;
+}
+
+.event-info table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.event-info th, .event-info td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+.event-info tr:hover {
+    background-color: #f2f2f2;
+}
+
+/* FORM CARD */
+.form-card {
+    width: 60%;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    background: #4e73df;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    height: 80px;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #4e73df;
+    outline: none;
+}
+
+/* OPTIONS */
+.option-group input {
+    margin-right: 5px;
+}
+
+/* DECLARATION */
+.declaration {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* BUTTONS */
+.button-group {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit {
+    background: #1cc88a;
+    color: white;
+}
+
+.btn-submit:hover {
+    background: #17a673;
+}
+
+.btn-reset {
+    background: #e74a3b;
+    color: white;
+}
+
+.btn-reset:hover {
+    background: #c0392b;
+}
+
+/* SUCCESS MESSAGE */
+#successMessage {
+    text-align: center;
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+}
+
+/* PARTICIPANTS TABLE */
+.participants {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.participants table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.participants th, .participants td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+.participants th {
+    background: #4e73df;
+    color: white;
+}
+
+.participants tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+.participants tr:hover {
+    background: #ddd;
+}
+
+/* FOOTER */
+footer {
+    background: #343a40;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}
